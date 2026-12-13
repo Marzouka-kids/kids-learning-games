@@ -1,6 +1,6 @@
 # ألعاب تعليمية للأطفال — Kids Learning Games
 
-One link for all the games: https://nourmarzouka.github.io/kids-learning-games/
+One link for all the games: https://marzouka-kids.github.io/kids-learning-games/
 
 The page lists every public repository of this account that has the topic `nour-kids-games`, newest first. It reads the repositories from the GitHub API. To add a new game:
 
